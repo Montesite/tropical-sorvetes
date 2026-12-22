@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.tropicalsorvetes.com.br/sitemap.xml
+Sitemap: https://tropicalsorvetesceara.com.br/sitemap.xml
